@@ -34,7 +34,7 @@ window.E.push(
  o:"Galen's view, which Miskawayh reports, that some people are good by nature, some bad and some in between, and that education changes little. From the other side, traditionalist critics saw a Greek ethic with a light Islamic surface.",
  v:"Confirm which training details come from Bryson, and the report of Galen's view, against Zurayk."},
 
-{n:"Al-Ghazālī, Deliverance from Error", t:"islam", d:"written c. 1106–1110", era:"Medieval",
+{n:"Al-Ghazālī, Deliverance from Error", na:["al-ghazali-the-incoherence-of-the-philosophers-discussion-17","Al-Ghazālī, The Incoherence of the Philosophers, Discussion 17"], t:"islam", d:"written c. 1106–1110", era:"Medieval",
  by:"Abū Ḥāmid al-Ghazālī", wk:"The_Deliverance_from_Error",
  mn:"mixed", es:"within", mo:"curiosity", sc:"graded", au:"tradition", f:"f",
  read:"<i>Al-Munqidh min al-Ḍalāl</i>: the opening on taqlīd; the two months of skepticism; the sections on the Taʿlīmiyya and the Sufis; the crisis of 1095", tr:"Richard J. McCarthy, <i>Deliverance from Error</i> (Fons Vitae, 2000), or W. Montgomery Watt (1953)",
@@ -64,7 +64,7 @@ window.E.push(
  mc:"Knowledge joined to action. Knowledge without action, he writes, is madness.",
  o:"Historians once blamed his ranking of the sciences for the later narrowing of madrasa curricula; that thesis is now widely contested, but the question of what his classification licensed remains. Ibn Khaldūn's naturalism offers a quieter alternative."},
 
-{n:"Ibn Ṭufayl, Ḥayy ibn Yaqẓān", t:"islam", d:"c. 1105–1185", era:"Medieval",
+{n:"Ibn Ṭufayl, Ḥayy ibn Yaqẓān", na:["ibn-tufayl-hayy-ibn-yaqzan","Ibn Ṭufayl, Ḥayy ibn Yaqẓān"], t:"islam", d:"c. 1105–1185", era:"Medieval",
  by:"Abū Bakr ibn Ṭufayl", wk:"Hayy_ibn_Yaqdhan",
  mn:"good", es:"within", mo:"curiosity", sc:"graded", au:"self", f:"f",
  read:"The whole tale (short); especially the gazelle's death, the discovery of the Necessary Being, and the visit to Salāmān's island", tr:"Lenn Evan Goodman, <i>Ibn Tufayl's Hayy ibn Yaqzan</i> (1972; updated 2009)", ol:[["Simon Ockley translation (Project Gutenberg)","https://www.gutenberg.org/ebooks/16831"]],
@@ -79,7 +79,7 @@ window.E.push(
  mc:"Unaided ascent from observation to the divine, and the failure to pass it on.",
  o:"In the 13th century Ibn al-Nafīs wrote a counter-tale, <i>Theologus Autodidactus</i>, in which the solitary reasoner deduces the necessity of prophecy and law. A modern objection follows the Great Speech of the <i>Protagoras</i>: thought develops in a language learned from others, so Hayy's silent progress is the one thing the story cannot have."},
 
-{n:"Ibn Rushd, The Decisive Treatise", t:"islam", d:"c. 1179", era:"Medieval",
+{n:"Ibn Rushd, The Decisive Treatise", na:["ibn-rushd-the-incoherence-of-the-incoherence","Ibn Rushd, The Incoherence of the Incoherence"], t:"islam", d:"c. 1179", era:"Medieval",
  by:"Abū al-Walīd ibn Rushd (Averroes)", wk:"Fasl_al-Maqal",
  mn:"neutral", es:"within", mo:"curiosity", sc:"graded", au:"tradition", f:"t",
  read:"<i>Faṣl al-Maqāl</i>, the whole (about 30 pages)", tr:"Charles E. Butterworth, <i>Decisive Treatise</i> (2001)", ol:[["Jamil-ur-Rehman translation, in The Philosophy and Theology of Averroes (Project Gutenberg)","https://www.gutenberg.org/ebooks/65708"]],

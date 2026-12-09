@@ -2,7 +2,7 @@
 window.E = window.E || [];
 window.E.push(
 
-{n:"Aristotle on habit and practical wisdom", t:"west", d:"4th c. BCE", era:"Ancient",
+{n:"Aristotle on habit and practical wisdom", na:["aristotle-physics-ii","Aristotle, Physics II"], t:"west", d:"4th c. BCE", era:"Ancient",
  by:"Aristotle", wk:"Nicomachean_Ethics",
  mn:"neutral", es:"within", mo:"honour", sc:"restricted", au:"state", f:"f",
  read:"<i>Nicomachean Ethics</i> I.3, II.1–4, VI.5–8, X.9; <i>Politics</i> VIII.1–3", tr:"Terence Irwin, <i>Nicomachean Ethics</i> (3rd ed., 2019); C. D. C. Reeve, <i>Politics</i> (1998)", ol:[["Nicomachean Ethics, W. D. Ross","http://classics.mit.edu/Aristotle/nicomachaen.html"],["Politics, Benjamin Jowett","http://classics.mit.edu/Aristotle/politics.html"]],
@@ -32,7 +32,7 @@ window.E.push(
  mc:"The good man skilled in speaking: eloquence joined to character.",
  o:"Plato's <i>Gorgias</i> had already denied that skill in persuasion has any tie to goodness. Quintilian's definition answers by stipulation, and the question returns wherever rhetoric is taught, now including in the training of persuasive machines."},
 
-{n:"Montaigne, Of the Education of Children", t:"west", d:"1580", era:"Early modern",
+{n:"Montaigne, Of the Education of Children", na:["montaigne-apology-for-raymond-sebond","Montaigne, Apology for Raymond Sebond"], t:"west", d:"1580", era:"Early modern",
  by:"Michel de Montaigne", wk:"Essays_(Montaigne)",
  mn:"neutral", es:"within", mo:"curiosity", sc:"restricted", au:"teacher", f:"f",
  read:"<i>Essays</i> I.26 (I.25 in some editions), with I.25 ‘Of Pedantry’", tr:"Donald M. Frame (1958) or M. A. Screech (1991)", ol:[["Charles Cotton translation (Project Gutenberg)","https://www.gutenberg.org/ebooks/search/?query=essays+of+michel+de+montaigne"]],
@@ -47,11 +47,11 @@ window.E.push(
  mc:"Judgment: a well-made head that receives nothing on authority and passes everything through its own sieve.",
  o:"The scheme assumes a tutor for one aristocratic boy. Pascal objected on another ground: judgment cultivated without grace remains in uncertainty, and Montaigne's project of painting himself was, in Pascal's word, foolish."},
 
-{n:"Pico della Mirandola, Oration on the Dignity of Man", t:"west", d:"1486; published 1496", era:"Early modern",
+{n:"Pico della Mirandola, Oration on the Dignity of Man", na:["pico-della-mirandola-oration-on-the-dignity-of-man","Pico della Mirandola, Oration on the Dignity of Man"], t:"west", d:"1486; published 1496", era:"Early modern",
  by:"Giovanni Pico della Mirandola", wk:"Oration_on_the_Dignity_of_Man",
  mn:"unfinished", es:"chosen", mo:"will", sc:"open", au:"self", f:"f",
  read:"The opening (Abdala the Saracen and God's speech to Adam), then the ladder of moral philosophy, dialectic, natural philosophy and theology", tr:"Francesco Borghesi, Michael Papio and Massimo Riva, <i>Oration on the Dignity of Man: A New Translation and Commentary</i> (2012); or A. Robert Caponigri (1956)",
- w:"Written at twenty-three as the opening speech for a public disputation in Rome on nine hundred theses drawn from every philosophy and religion he knew. The pope suspended the disputation, a papal commission found thirteen theses suspect, and the speech was published only after Pico's death. It opens by quoting ‘Abdala the Saracen’: nothing on the world's stage is more wonderful than man.",
+ w:"Written at twenty-three as the opening speech for a public disputation in Rome on nine hundred theses drawn from every philosophy and religion he knew. The pope suspended the disputation, a papal commission found thirteen theses suspect in 1487, Innocent VIII then condemned all nine hundred, and the speech was published only after Pico's death. It opens by quoting ‘Abdala the Saracen’: nothing on the world's stage is more wonderful than man.",
  p:"A being made last, after every place in creation had been filled. God tells Adam that he has been given no fixed seat, no form of his own and no function peculiar to him, so that he may shape himself as he chooses, sinking to the level of the brutes or being reborn among the divine. The learner has no settled nature; he is what he makes himself.",
  e:"Ascent toward God through purification, illumination and union. The freedom is real and the choice is his, but the direction of the climb is given.",
  x:"A ladder of disciplines: moral philosophy to quiet the passions, dialectic to order reason, natural philosophy to know the world, theology to know God. And a conviction that every tradition, Greek, Arab, Jewish and Christian, holds part of the truth, so that the learner should study them all.",
@@ -60,7 +60,6 @@ window.E.push(
  k:"The philosophers of every school, read side by side. Pico studied at Padua and Paris, learned Hebrew and Arabic, and read Averroes and the Kabbalah with Jewish teachers, among them Elijah del Medigo and Flavius Mithridates.",
  wo:"Not addressed; the ladder of learning is contemplative.",
  mc:"Self-making: the power to become what one chooses, which Pico thought set human beings above the fixed natures of the angels.",
- o:"Brian Copenhaver argues that reading the <i>Oration</i> as a manifesto of human dignity and self-making is a modern projection: the speech is about mystical ascent, and its ‘dignity’ is the soul's power to leave its human condition behind. Sartre would add that a self with a fixed destination is not truly unfinished.",
- v:"Confirm the date (1487) and count of the theses the papal commission found suspect."}
+ o:"Brian Copenhaver argues that reading the <i>Oration</i> as a manifesto of human dignity and self-making is a modern projection: the speech is about mystical ascent, and its ‘dignity’ is the soul's power to leave its human condition behind. Sartre would add that a self with a fixed destination is not truly unfinished."}
 
 );

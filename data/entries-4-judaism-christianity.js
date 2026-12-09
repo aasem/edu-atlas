@@ -18,7 +18,7 @@ window.E.push(
  o:"The tradition contains its own hardest case. Elisha ben Abuya became an apostate, called simply ‘the Other’, and Rabbi Meir kept learning from him; Meir, the Talmud says, found a pomegranate, ate the fruit and threw away the peel (Ḥagigah 15b). Can teaching be separated from the teacher's life? Avot itself suggests not.",
  v:"The numbering of Avot varies between editions (1.17, 3.17 and 5.15 especially). Check the Talmud references (Taʿanit 7a, Eruvin 13b, Ḥagigah 15b, Sotah 20a, Kiddushin 29a) before citing."},
 
-{n:"Augustine, The Teacher", t:"abr", d:"389 CE", era:"Ancient",
+{n:"Augustine, The Teacher", na:["augustine-the-literal-meaning-of-genesis","Augustine, The Literal Meaning of Genesis"], t:"abr", d:"389 CE", era:"Ancient",
  by:"Augustine of Hippo", wk:"De_Magistro",
  mn:"bad", es:"within", mo:"longing", sc:"open", au:"teacher", f:"f",
  read:"<i>De Magistro</i>, esp. chs. 10–14; <i>Confessions</i> I.9–19 on his own schooling", tr:"Peter King, <i>Against the Academicians and The Teacher</i> (1995)", ol:[["The Teacher, 1924 translation (Princeton Theological Seminary)","https://commons.ptsem.edu/id/philosophyofteac00augu"],["Confessions, Book I (New Advent)","https://www.newadvent.org/fathers/110101.htm"]],
@@ -49,7 +49,7 @@ window.E.push(
  o:"A modern objection asks what happens to this patient, memory-centred reading when knowledge expands beyond what anyone can learn ‘in order’. Illich's answer was that the change was not progress but a different kind of mind.",
  v:"Check the book and chapter for the passage on exile (III.19) and the list of mechanical arts (II.20)."},
 
-{n:"Maimonides, Guide of the Perplexed", t:"abr", d:"c. 1190", era:"Medieval",
+{n:"Maimonides, Guide of the Perplexed", na:["maimonides-the-guide-of-the-perplexed-iii-13","Maimonides, The Guide of the Perplexed III.13"], t:"abr", d:"c. 1190", era:"Medieval",
  by:"Moses Maimonides", wk:"The_Guide_for_the_Perplexed",
  mn:"neutral", es:"within", mo:"curiosity", sc:"graded", au:"tradition", f:"b",
  read:"The Introduction to Part I; I.1 (image); I.31–35 (why metaphysics cannot be taught first, and what must be taught to everyone); III.54", tr:"Shlomo Pines, <i>The Guide of the Perplexed</i> (1963)", ol:[["M. Friedländer translation","https://sacred-texts.com/jud/gfp/"]],
@@ -64,7 +64,7 @@ window.E.push(
  mc:"Understanding that flashes and is hidden again, which the reader must work out for himself from chapter headings.",
  o:"The Maimonidean controversy of the 1230s, in which his philosophical works were denounced and by some accounts burned. Earlier, Judah Halevi's <i>Kuzari</i> had argued that the God of the philosophers is not the God of Abraham, and that a people's living tradition carries what demonstration cannot."},
 
-{n:"Aquinas, On the Teacher", t:"abr", d:"1256–59", era:"Medieval",
+{n:"Aquinas, On the Teacher", na:["aquinas-on-dominion-and-natural-law","Aquinas on dominion and natural law"], t:"abr", d:"1256–59", era:"Medieval",
  by:"Thomas Aquinas", wk:"Thomas_Aquinas",
  mn:"mixed", es:"within", mo:"curiosity", sc:"open", au:"teacher", f:"t",
  read:"<i>Disputed Questions on Truth</i>, q. 11, art. 1 (and arts. 2–4)", tr:"James V. McGlynn, <i>Truth</i>, vol. 2 (1953)", ol:[["Question 11, McGlynn translation","https://isidore.co/aquinas/english/QDdeVer11.htm"]],

@@ -94,7 +94,7 @@ window.E.push(
  o:"The Mādhyamika Buddhist Nāgārjuna used something like <i>vitaṇḍā</i> as his whole method, refuting every position without holding one, and claimed that this, not system-building, is liberating. The dispute is over whether refutation without a thesis of one's own can be a path to truth.",
  v:"Check the sūtra numbers for the three kinds of debate (1.2.1–3) and the thorn fence (4.2.50) against Jha."},
 
-{n:"The Buddha's discourses", t:"india", d:"Pali canon, oral c. 5th–4th c. BCE", era:"Ancient",
+{n:"The Buddha's discourses", na:["the-buddha-on-dependent-origination","The Buddha on dependent origination"], t:"india", d:"Pali canon, oral c. 5th–4th c. BCE", era:"Ancient",
  by:"Kālāma Sutta (AN 3.65) and Alagaddūpama Sutta (MN 22)", wk:"Kalama_Sutta",
  mn:"mixed", es:"within", mo:"longing", sc:"open", au:"self", f:"f",
  read:"AN 3.65 (the Kālāmas); MN 22 (the water snake and the raft); SN 45.2 (good friendship)", tr:"Bhikkhu Bodhi, <i>In the Buddha's Words</i> (2005), which includes all three", ol:[["Kālāma Sutta","https://www.accesstoinsight.org/tipitaka/an/an03/an03.065.than.html"],["Alagaddūpama Sutta","https://www.accesstoinsight.org/tipitaka/mn/mn.022.than.html"]],
@@ -124,7 +124,7 @@ window.E.push(
  mc:"Skilful means: knowing what this hearer can receive now. Fitting the teaching to the person is the teacher's art.",
  o:"A Kantian would object that a provisional untruth, however kindly meant, treats the learner as someone to be managed rather than addressed. Within Buddhism, the parable raises the question of who may claim to know the final meaning, and the sutra's own polemic against earlier schools shows how the claim can be used."},
 
-{n:"Śaṅkara, Upadeśasāhasrī", t:"india", d:"8th c. CE", era:"Medieval",
+{n:"Śaṅkara, Upadeśasāhasrī", na:["sankara-on-maya","Śaṅkara on māyā"], t:"india", d:"8th c. CE", era:"Medieval",
  by:"Ādi Śaṅkara", wk:"Upadesasahasri",
  mn:"good", es:"within", mo:"longing", sc:"restricted", au:"teacher", f:"t",
  read:"Prose part, ch. 1 (‘How to enlighten the pupil’) and ch. 2 (a dialogue of teacher and pupil)", tr:"Sengaku Mayeda, <i>A Thousand Teachings</i> (1979)",

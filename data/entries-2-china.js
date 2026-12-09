@@ -33,7 +33,7 @@ window.E.push(
  mc:"The sprouts: the alarm at a child about to fall into a well, felt before any calculation.",
  o:"Xunzi's whole philosophy of learning is a reply. If people are good by nature, why do they need sages, rituals and laws at all, and why is the world in disorder?"},
 
-{n:"Xunzi", t:"china", d:"3rd c. BCE", era:"Ancient",
+{n:"Xunzi", na:["xunzi-discourse-on-heaven","Xunzi, Discourse on Heaven"], t:"china", d:"3rd c. BCE", era:"Ancient",
  by:"Xun Kuang", wk:"Xunzi_(book)",
  mn:"bad", es:"within", mo:"reverence", sc:"open", au:"teacher", f:"f",
  read:"Ch. 1 (‘An Exhortation to Learning’); ch. 2 (‘Cultivating Oneself’); ch. 23 (‘Human Nature Is Bad’)", tr:"Eric L. Hutton, <i>Xunzi: The Complete Text</i> (2014)",
@@ -64,7 +64,7 @@ window.E.push(
  o:"It assumes the state's interest in schooling and a stable hierarchy in which the teacher's honour supports the ruler's. The Daoist would reply that the most important thing in the jade was never put there by the carver.",
  v:"Check the wording of the craft comparison, the founder's son and the bow-maker's son, against Legge."},
 
-{n:"Daodejing", t:"china", d:"c. 4th c. BCE", era:"Ancient",
+{n:"Daodejing", na:["laozi-daodejing","Laozi, Daodejing"], t:"china", d:"c. 4th c. BCE", era:"Ancient",
  by:"Attributed to Laozi", wk:"Tao_Te_Ching",
  mn:"good", es:"within", mo:"longing", sc:"graded", au:"teacher", f:"f",
  read:"Chs. 2, 3, 19–20, 27, 28, 48, 65", tr:"D. C. Lau (Penguin, 1963) or P. J. Ivanhoe (2002)", ol:[["Chinese with Legge's English","https://ctext.org/dao-de-jing"]],
@@ -80,7 +80,7 @@ window.E.push(
  o:"Chapters 3 and 65 say that the sage keeps the people without knowledge and desire, and that the ancients did not use the Way to enlighten the people but to keep them simple. Read politically, this is a programme for keeping subjects ignorant, and the Legalist Han Fei wrote commentary on Laozi for just that use.",
  v:"Chapter numbers follow the received text; the Mawangdui and Guodian manuscripts order some chapters differently."},
 
-{n:"Zhuangzi", t:"china", d:"4th–3rd c. BCE", era:"Ancient",
+{n:"Zhuangzi", na:["zhuangzi","Zhuangzi"], t:"china", d:"4th–3rd c. BCE", era:"Ancient",
  by:"Zhuang Zhou and later hands", wk:"Zhuangzi_(book)",
  mn:"good", es:"within", mo:"curiosity", sc:"open", au:"self", f:"f",
  read:"Ch. 3 (Cook Ding); ch. 6 (sitting and forgetting); ch. 13 (Wheelwright Bian); ch. 17 (the frog in the well); ch. 26 (the fish trap)", tr:"Brook Ziporyn, <i>Zhuangzi: The Complete Writings</i> (2020), or Burton Watson (1968)", ol:[["Chinese with Legge's English","https://ctext.org/zhuangzi"]],
@@ -95,7 +95,7 @@ window.E.push(
  mc:"The knack that cannot be put into words: Wheelwright Bian could not teach it to his own son.",
  o:"Xunzi's verdict: Zhuangzi was blinded by Heaven and did not know the human (ch. 21 of the <i>Xunzi</i>). The craftsman's knack was itself acquired through years of apprenticeship, which is transmission of a kind words describe badly but practice achieves."},
 
-{n:"Zhu Xi on learning and reading", t:"china", d:"1130–1200", era:"Medieval",
+{n:"Zhu Xi on learning and reading", na:["zhu-xi-on-principle-and-vital-stuff","Zhu Xi on principle and vital stuff"], t:"china", d:"1130–1200", era:"Medieval",
  by:"Zhu Xi", wk:"Zhu_Xi",
  mn:"mixed", es:"within", mo:"reverence", sc:"restricted", au:"tradition", f:"b",
  read:"<i>Classified Conversations</i> (Zhuzi yulei), chs. 10–11 on reading; the <i>White Deer Grotto Academy</i> articles (1180); his supplement to <i>Great Learning</i> ch. 5", tr:"Daniel K. Gardner, <i>Learning to Be a Sage</i> (1990)",
@@ -110,7 +110,7 @@ window.E.push(
  mc:"Reading until the words seem to come from one's own mouth and the thoughts from one's own mind: understanding that has become the reader's own.",
  o:"At the Goose Lake Temple meeting in 1175, Lu Xiangshan called his method fragmented and trivial and told students first to establish the great thing, the heart; the Six Classics, Lu said, are footnotes to me. History added a heavier objection: from 1313 to 1905 Zhu's commentaries were the basis of the civil service examinations, and a programme of self-cultivation became the content of a memorization test."},
 
-{n:"Wang Yangming, Instructions for Practical Living", t:"china", d:"1472–1529", era:"Early modern",
+{n:"Wang Yangming, Instructions for Practical Living", na:["wang-yangming-and-the-bamboo","Wang Yangming and the bamboo"], t:"china", d:"1472–1529", era:"Early modern",
  by:"Wang Shouren (Yangming)", wk:"Wang_Yangming",
  mn:"good", es:"within", mo:"will", sc:"open", au:"self", f:"f",
  read:"Secs. 3–5 (the unity of knowing and acting); the bamboo story; the letter to Luo Qinshun (sec. 173); ‘Instructions for Elementary Education’", tr:"Wing-tsit Chan, <i>Instructions for Practical Living</i> (1963)",

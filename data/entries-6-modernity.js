@@ -2,7 +2,7 @@
 window.E = window.E || [];
 window.E.push(
 
-{n:"Bacon, The Advancement of Learning", t:"mod", home:"European", d:"1605; expanded in Latin 1623", era:"Early modern",
+{n:"Bacon, The Advancement of Learning", na:["bacon-the-new-organon","Bacon, The New Organon"], t:"mod", home:"European", d:"1605; expanded in Latin 1623", era:"Early modern",
  by:"Francis Bacon", wk:"The_Advancement_of_Learning",
  mn:"mixed", es:"market", mo:"reward", sc:"graded", au:"state", f:"t",
  read:"Book I, the passage on the true end of knowledge; Book II, the address to the king on the universities and the section on final causes; <i>Novum Organum</i> I.38–44 on the idols (1620)", tr:"Original English; ed. Brian Vickers in <i>Francis Bacon: The Major Works</i> (Oxford, 2002)", ol:[["Full text (Project Gutenberg)","https://www.gutenberg.org/ebooks/5500"]],
@@ -17,7 +17,7 @@ window.E.push(
  mc:"Nothing he names. His method was meant to leave little to the sharpness of wits and place all understandings nearly on a level (<i>Novum Organum</i> I.61), which is the programme machines continue.",
  o:"Bacon removed final causes from the study of nature: in the Latin <i>De Augmentis</i> (1623) he calls their search barren, like a virgin consecrated to God, which produces nothing. Horkheimer and Adorno open <i>Dialectic of Enlightenment</i> (1944) with Bacon, arguing that knowledge pursued as power over nature ends as power over human beings. For this atlas his importance is that a nature without ends, human nature included, can receive its purpose only from outside."},
 
-{n:"Locke, Some Thoughts Concerning Education", t:"mod", home:"European", d:"1693", era:"Early modern",
+{n:"Locke, Some Thoughts Concerning Education", na:["locke-on-qualities-thinking-matter-and-property","Locke on qualities, thinking matter and property"], t:"mod", home:"European", d:"1693", era:"Early modern",
  by:"John Locke", wk:"Some_Thoughts_Concerning_Education",
  mn:"neutral", es:"state", mo:"honour", sc:"restricted", au:"teacher", f:"f",
  read:"§§1, 33, 56–58, 64–66, 81, 134, 216; with <i>Essay Concerning Human Understanding</i> II.1.2", tr:"Original English; ed. John and Jean Yolton (1989)", ol:[["Full text (Standard Ebooks)","https://standardebooks.org/ebooks/john-locke/some-thoughts-concerning-education/text/single-page"]],
@@ -33,12 +33,12 @@ window.E.push(
  o:"Leibniz, in the <i>New Essays</i>, replied that the mind is less like blank paper than like a block of marble with veins that mark out the shape of a figure. Rousseau rejected reasoning with children: childhood, he said, is the sleep of reason.",
  v:"Check the section range for the manual trades (§§201–9) and the wording of the wax and white-paper passage (§216)."},
 
-{n:"Rousseau, Emile", t:"mod", home:"European", d:"1762", era:"Early modern",
+{n:"Rousseau, Emile", na:["rousseau-the-natural-man-and-the-reveries","Rousseau, the natural man and the Reveries"], t:"mod", home:"European", d:"1762", era:"Early modern",
  by:"Jean-Jacques Rousseau", wk:"Emile,_or_On_Education",
  mn:"good", es:"growth", mo:"curiosity", sc:"restricted", au:"teacher", f:"f",
  read:"Book I (opening; man or citizen); Book II (negative education); Book III (Robinson Crusoe); Book V (Sophie)", tr:"Allan Bloom, <i>Emile, or On Education</i> (1979)", ol:[["Barbara Foxley translation (Project Gutenberg)","https://www.gutenberg.org/ebooks/5427"]],
  w:"A treatise in the form of a novel. Everything is good as it comes from the hands of the Author of things; everything degenerates in the hands of man. A tutor raises an imaginary boy, Emile, from birth to marriage. The book was condemned and burned in Paris and Geneva the year it appeared.",
- p:"Naturally good, with an original self-love (<i>amour de soi</i>) that society turns into vanity and comparison (<i>amour-propre</i>). The child is not a small adult and has its own ways of seeing, thinking and feeling.",
+ p:"Naturally good, with an original self-love (<i>amour de soi</i>) that society turns into vanity and comparison (<i>amour-propre</i>). Yet Book I also says that we do not know what our nature permits us to be: the nature is good, but its limits are not fixed in advance. The child is not a small adult and has its own ways of seeing, thinking and feeling.",
  e:"A natural man who can live in society without being corrupted by it. Book I poses the choice between making a man and making a citizen, since one cannot do both.",
  x:"In childhood, as little as possible: the first education should be purely negative, preserving the heart from vice and the mind from error rather than teaching virtue or truth. The child learns from the resistance of things, not from words or commands. The only book for the young Emile is <i>Robinson Crusoe</i>.",
  mv:"Curiosity and present usefulness. From about the age of twelve Emile's question about everything is ‘What is it good for?’",
@@ -48,7 +48,7 @@ window.E.push(
  mc:"Learning from the resistance of things rather than from words.",
  o:"Mary Wollstonecraft, in <i>A Vindication of the Rights of Woman</i> (1792), attacked Book V, where Sophie is educated only to please and serve Emile. Readers have never forgotten that Rousseau, by his own account in the <i>Confessions</i>, left all five of his children at a foundling hospital."},
 
-{n:"Kant, Enlightenment and Pedagogy", t:"mod", home:"European", d:"1784; lectures published 1803", era:"Modern",
+{n:"Kant, Enlightenment and Pedagogy", na:["kant-critique-of-judgment","Kant, Critique of Judgment"], t:"mod", home:"European", d:"1784; lectures published 1803", era:"Modern",
  by:"Immanuel Kant", wk:"What_Is_Enlightenment%3F",
  mn:"mixed", es:"within", mo:"will", sc:"open", au:"self", f:"f",
  read:"‘An Answer to the Question: What Is Enlightenment?’ (1784, 8 pages); <i>Lectures on Pedagogy</i>, introduction", tr:"Robert Louden in <i>Anthropology, History, and Education</i> (Cambridge, 2007)", ol:[["What Is Enlightenment?","https://archive.org/details/AnswerTheQuestionWhatIsEnlightenment"],["On Education, Churton translation (Online Library of Liberty)","https://oll.libertyfund.org/titles/kant-kant-on-education-uber-padagogik"]],
@@ -127,7 +127,7 @@ window.E.push(
  mc:"Nothing the Minute names. It wanted interpreters between rulers and ruled.",
  o:"Gandhi's <i>Hind Swaraj</i> (1909) argued that to give millions a knowledge of English is to enslave them. For South Asia the Minute is the origin of the lasting split between the madrasa and the school, and of the question every later entry in this section from the subcontinent tries to answer. It is the clearest case of the modern reversal: the purpose was fixed first, and a person was assumed to fit it."},
 
-{n:"Sir Syed and Aligarh", t:"mod", home:"Islamic, South Asia", d:"1817–1898; college founded 1875", era:"Modern",
+{n:"Sir Syed and Aligarh", na:["sayyid-ahmad-khan-on-the-work-and-the-word-of-god","Sayyid Ahmad Khan on the work and the word of God"], t:"mod", home:"Islamic, South Asia", d:"1817–1898; college founded 1875", era:"Modern",
  by:"Sayyid Ahmad Khan", wk:"Syed_Ahmad_Khan",
  mn:"neutral", es:"state", mo:"reward", sc:"restricted", au:"teacher", f:"t",
  read:"His essays in <i>Tahzib al-Akhlaq</i> (from 1870) on reason, nature and revelation; the founding documents of the Muhammadan Anglo-Oriental College", tr:"Selections in Christian W. Troll, <i>Sayyid Ahmad Khan: A Reinterpretation of Muslim Theology</i> (1978)", ta:["the-muhammadan-anglo-oriental-college-aligarh","The Muhammadan Anglo-Oriental College, Aligarh"],
@@ -158,7 +158,7 @@ window.E.push(
  mc:"A philosophical habit of mind: seeing things in their relations, which no store of information supplies.",
  o:"The utilitarians he was answering, and the Humboldtian research university that soon made his separation of teaching from research obsolete. A religious objection also follows from his own premise: if knowledge cannot make anyone good, why should the Church found universities?"},
 
-{n:"Nietzsche, Schopenhauer as Educator", t:"mod", home:"European", d:"1872–1874", era:"Modern",
+{n:"Nietzsche, Schopenhauer as Educator", na:["nietzsche-on-the-de-deification-of-nature","Nietzsche on the de-deification of nature"], t:"mod", home:"European", d:"1872–1874", era:"Modern",
  by:"Friedrich Nietzsche", wk:"Untimely_Meditations",
  mn:"unfinished", es:"chosen", mo:"will", sc:"graded", au:"self", f:"f",
  read:"‘Schopenhauer as Educator’ (Untimely Meditations III), §§1–3; ‘On the Future of Our Educational Institutions’ (1872), lecture 1", tr:"R. J. Hollingdale, <i>Untimely Meditations</i> (1983); Damion Searls, <i>Anti-Education</i> (2016)", ol:[["Thoughts out of Season, Part II (Project Gutenberg)","https://www.gutenberg.org/ebooks/38226"]],
@@ -203,7 +203,7 @@ window.E.push(
  mc:"Culture, broad sympathy and knowledge of the world, which he called the true object of the schools.",
  o:"Washington's side held that a few college graduates could not lift a people without an economic base beneath them. Du Bois himself revised the idea in 1948, criticizing the talented tenth for its elitism."},
 
-{n:"Weber, Science as a Vocation", t:"mod", home:"European", d:"lecture 1917; published 1919", era:"Modern",
+{n:"Weber, Science as a Vocation", na:["weber-science-as-a-vocation","Weber, Science as a Vocation"], t:"mod", home:"European", d:"lecture 1917; published 1919", era:"Modern",
  by:"Max Weber", wk:"Science_as_a_Vocation",
  mn:"neutral", es:"chosen", mo:"will", sc:"open", au:"self", f:"t",
  read:"The whole lecture (about 40 pages)", tr:"Rodney Livingstone, in <i>The Vocation Lectures</i> (2004)",
@@ -232,9 +232,9 @@ window.E.push(
  k:"The teacher arranges the environment and takes part in the shared activity. Aims are internal to activities, not imposed from outside. In 1938 Dewey criticized progressive schools that took ‘freedom’ to mean the absence of direction.",
  wo:"Occupations such as gardening, cooking, weaving and carpentry belong at the centre of the curriculum, and liberal and vocational education should not be split (ch. 23).",
  mc:"Intelligence as inquiry in a live situation: reconstructing experience by acting on it.",
- o:"Robert Maynard Hutchins argued for a fixed curriculum of great books because human nature is the same everywhere. Arendt's ‘Crisis in Education’ was aimed in part at what American schools had made of Dewey."},
+ o:"Critics asked: growth toward what? Dewey answered in <i>Experience and Education</i> (1938, ch. 3) with the burglar who grows in skill, and allowed only growth that opens the way to further growth, a test his critics found circular. The end that growth was meant to replace returns as a criterion. Robert Maynard Hutchins argued for a fixed curriculum of great books because human nature is the same everywhere. Arendt's ‘Crisis in Education’ was aimed in part at what American schools had made of Dewey."},
 
-{n:"Tagore, The Parrot's Training", t:"mod", home:"Indian", d:"1918; Visva-Bharati founded 1921", era:"Modern",
+{n:"Tagore, The Parrot's Training", na:["tagore-sadhana","Tagore, Sādhanā"], t:"mod", home:"Indian", d:"1918; Visva-Bharati founded 1921", era:"Modern",
  by:"Rabindranath Tagore", wk:"Rabindranath_Tagore",
  mn:"good", es:"within", mo:"curiosity", sc:"open", au:"teacher", f:"f",
  read:"‘The Parrot's Training’ (a short fable); ‘My School’ in <i>Personality</i> (1917)", tr:"Original Bengali and Tagore's own English", ol:[["The Parrot's Training (Internet Archive)","https://archive.org/details/ParrotsTraining-RabindranathTagore"]], ta:["tagores-santiniketan","Tagore's Santiniketan"],
@@ -265,7 +265,7 @@ window.E.push(
  mc:"Choosing one's own work by capacity. Any system that assigns people to tasks by origin repeats what he opposed in caste.",
  o:"Gandhi replied in <i>Harijan</i> (1936), condemning untouchability while defending varṇa as a division of hereditary callings; Ambedkar answered that the defence of varṇa was the defence of caste. The quarrel between them is the sharpest modern Indian form of the question of who may learn."},
 
-{n:"Gandhi, Basic Education (Nai Talim)", t:"mod", home:"Indian", d:"1937", era:"Modern",
+{n:"Gandhi, Basic Education (Nai Talim)", na:["gandhi-hind-swaraj","Gandhi, Hind Swaraj"], t:"mod", home:"Indian", d:"1937", era:"Modern",
  by:"M. K. Gandhi; scheme drafted by a committee under Zakir Husain", wk:"Nai_Talim",
  mn:"good", es:"within", mo:"reverence", sc:"open", au:"tradition", f:"f",
  read:"Gandhi's <i>Harijan</i> articles of July to October 1937; the Wardha conference resolutions and the Zakir Husain committee report (1938)", tr:"Original English and Hindustani; Gandhi, <i>Basic Education</i> (Navajivan, 1951)", ol:[["Gandhi on basic education (mkgandhi.org)","https://www.mkgandhi.org/voiceoftruth/basiceducation.php"]], ta:["the-wardha-scheme","The Wardha Scheme"],
@@ -280,7 +280,7 @@ window.E.push(
  mc:"The hand. In <i>Hind Swaraj</i> (1909) he called machinery the chief symbol of modern civilization.",
  o:"Critics argued that the scheme would tie village children to village crafts while others went on to modern professions, and the planners of independent India favoured industrial and technical education; the scheme faded after 1947. Tagore's objection, that a school built on production narrows the child's world, is the older one."},
 
-{n:"Iqbal, Reconstruction and Khudi", t:"mod", home:"Islamic, South Asia", d:"1915–1936", era:"Modern",
+{n:"Iqbal, Reconstruction and Khudi", na:["iqbal-the-reconstruction-of-religious-thought-in-islam","Iqbal, The Reconstruction of Religious Thought in Islam"], t:"mod", home:"Islamic, South Asia", d:"1915–1936", era:"Modern",
  by:"Muhammad Iqbal", wk:"The_Reconstruction_of_Religious_Thought_in_Islam",
  mn:"unfinished", es:"within", mo:"will", sc:"open", au:"self", f:"f",
  read:"<i>The Reconstruction of Religious Thought in Islam</i>, lectures 1, 4 and 5; <i>Asrar-i-Khudi</i> (1915); the section ‘Taleem o Tarbiyat’ in <i>Zarb-i-Kalim</i> (1936)", tr:"<i>Reconstruction</i> in Iqbal's English (1930/1934); <i>Asrar</i> trans. R. A. Nicholson, <i>The Secrets of the Self</i> (1920)", ol:[["The Reconstruction (Iqbal Cyber Library)","https://iqbalcyberlibrary.net/en/342.html"]], ta:["iqbal-on-schooling","Iqbal on schooling"],
@@ -310,7 +310,7 @@ window.E.push(
  mc:"Choice under anguish. No adviser and no system can choose in the student's place.",
  o:"Iris Murdoch, in ‘The Idea of Perfection’ (1964), argued that this picture of an empty, choosing will misdescribes moral life, which is mostly a matter of attention, of learning to see others justly before any choice arrives. That is an account of moral education Sartre's picture leaves no room for. Heidegger's ‘Letter on Humanism’ (1947) rejected Sartre's reading of his work."},
 
-{n:"Arendt, The Crisis in Education", t:"mod", home:"European-American", d:"1954; in <i>Between Past and Future</i> (1961)", era:"Contemporary",
+{n:"Arendt, The Crisis in Education", t:"mod", home:"European-American", d:"1958; in <i>Between Past and Future</i> (1961)", era:"Contemporary",
  by:"Hannah Arendt", wk:"Between_Past_and_Future",
  mn:"unfinished", es:"chosen", mo:"love", sc:"open", au:"teacher", f:"b",
  read:"The whole essay (about 25 pages)", tr:"Original English",

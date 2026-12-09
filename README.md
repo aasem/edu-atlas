@@ -6,7 +6,7 @@ Sixty-five texts on education from India, China, Islam, Judaism and Christianity
 
 Each text answers seven questions: anthropology, purpose, motive, scope, authority, work and the machine. The Big Picture sets the questions against the six traditions on one chart and opens onto every page.
 
-The atlas has a companion, [Taʿlīm in the Subcontinent](https://aasem.github.io/subcont-edu/), which follows what became of these answers in the subcontinent's schools. Where a text appears in both atlases, the entry links to the other reading.
+The atlas has a companion, [Taʿlīm in the Subcontinent](https://aasem.github.io/subcont-edu/), which follows what became of these answers in the subcontinent's schools. Where a text appears in both atlases, the entry links to the other reading. A second companion, the [Atlas of the Idea of Nature](https://aasem.github.io/nature-atlas/), asks what nature is and where we stand in it; where an author appears in both, the entry links there too.
 
 ## What is in the repository
 
@@ -28,6 +28,7 @@ Each entry is a JavaScript object. The fields are:
 | `mn`, `es`, `mo`, `sc`, `au`, `f` | the classifications: nature, where the end comes from, motive, scope, authority, formation or transmission (codes listed in `data/frame.js`) |
 | `read`, `tr`, `ol` | passages to read, a translation, and free texts online |
 | `ta` | the matching entry in Taʿlīm in the Subcontinent, if any |
+| `na` | the same author in the Atlas of the Idea of Nature, if any |
 | `w` | the work and its setting |
 | `p`, `e`, `x`, `mv`, `scp`, `k`, `wo`, `mc` | the answers in prose: 1 anthropology, 2 purpose, what is passed on, 3 motive, 4 scope, 5 authority, 6 work, 7 the machine. The first sentence of each appears on the question pages |
 | `o` | the strongest objection |

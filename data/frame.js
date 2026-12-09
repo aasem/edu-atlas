@@ -226,6 +226,8 @@ pages: {
 
 <p><b>A companion atlas.</b> <a href="https://aasem.github.io/subcont-edu/" target="_blank" rel="noopener">Taʿlīm in the Subcontinent</a> follows what became of these answers in the subcontinent's schools, from the Mughal grant to the Single National Curriculum. Eight texts appear in both atlases, and each entry links to the other reading.</p>
 
+<p><b>A second companion.</b> The <a href="https://aasem.github.io/nature-atlas/" target="_blank" rel="noopener">Atlas of the Idea of Nature</a> asks what nature is, where we stand in it, and what we may do to it. Its middle question is this atlas's first. Twenty-six authors appear in both, usually with different texts, and each of their entries here links to the reading there.</p>
+
 <p><b>To verify.</b> Where an entry carries a specific doubt about a passage number, a date or a quotation, it is noted under <i>To verify</i> at the end of the entry and should be checked against the primary text before citing.</p>
 
 <p class="colophon">Compiled by <a href="https://mechanomorph.substack.com" target="_blank" rel="noopener">Asim D. Bakhshi</a> with Claude, Anthropic's AI model. Each <i>Reading</i> belongs to the reader named above it, and can be constantly evolved as you read, reflect and reread the texts.</p>

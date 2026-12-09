@@ -1,6 +1,11 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atlas of Educational Philosophy</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="author" content="Asim D. Bakhshi">
+<meta name="description" content="Atlas of Educational Philosophy: sixty-five texts from six traditions, each read through one question: what kind of being does education presume the learner to be?">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=GFS+Didot&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -578,6 +583,7 @@ const SC=F.classes.sc;
 const AU=F.classes.au;
 const DIRECT=new Set(F.direct);
 const TA_URL="https://aasem.github.io/subcont-edu/#";
+const NA_URL="https://aasem.github.io/nature-atlas/#";
 const QS=F.questions;
 const ESSAY=Object.fromEntries(Object.entries(F.traditions).map(([k,v])=>[k,v.essay]));
 const BY_SLUG={};E.forEach(d=>{d.s=slug(d.n);BY_SLUG[d.s]=d});
@@ -668,7 +674,7 @@ function textView(d){
     <h1><a href="${wiki(d.wk)}" target="_blank" rel="noopener" title="About this text" style="text-decoration-color:var(--rule)">${d.n}</a></h1>
     <p class="by">${d.by}</p>
     <div class="pills"><span class="pill" style="color:var(--n-${d.mn})"><span class="pk">Nature</span>${MN[d.mn]}</span><span class="pill" style="color:var(--m-${d.mo})"><span class="pk">Motive</span>${MO[d.mo]}</span><span class="pill" style="color:var(--e-${d.es})"><span class="pk">End</span>${ES[d.es]}</span><span class="pill" style="color:var(--s-${d.sc})"><span class="pk">Scope</span>${SC[d.sc]}</span><span class="pill" style="color:var(--a-${d.au})"><span class="pk">Authority</span>${AU[d.au]}</span><span class="pill" style="color:var(--f-${d.f})"><span class="pk">Leans to</span>${LEAN[d.f]}</span></div>
-    <div class="rd"><p><b>Read</b>${d.read}</p>${ol}<p><b>Translation</b>${d.tr}</p>${d.ta?`<p><b>Also</b><a href="${TA_URL}${d.ta[0]}" target="_blank" rel="noopener">${d.ta[1]}</a> in Taʿlīm in the Subcontinent, read for purpose, medium, warrant, scope, who paid and fate</p>`:""}</div>
+    <div class="rd"><p><b>Read</b>${d.read}</p>${ol}<p><b>Translation</b>${d.tr}</p>${d.ta?`<p><b>Also</b><a href="${TA_URL}${d.ta[0]}" target="_blank" rel="noopener">${d.ta[1]}</a> in Taʿlīm in the Subcontinent, read for purpose, medium, warrant, scope, who paid and fate</p>`:""}${d.na?`<p><b>Nature</b><a href="${NA_URL}${d.na[0]}" target="_blank" rel="noopener">${d.na[1]}</a> in the Atlas of the Idea of Nature, read for nature, the human, knowing and what may be done</p>`:""}</div>
     <dl>
       <dt>The work</dt><dd>${d.w}</dd>
       <dt><a href="#q-anthropology"><span class="n">1</span> · Anthropology</a></dt><dd class="person">${d.p}</dd>
