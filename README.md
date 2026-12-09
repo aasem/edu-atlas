@@ -1,6 +1,6 @@
 # Atlas of Educational Philosophy
 
-Sixty-five texts on education from India, China, Islam, Judaism and Christianity, Greece, Rome and the Renaissance, and modernity, each read through one governing question:
+Sixty-six texts on education from India, China, Islam, Judaism and Christianity, Greece, Rome and the Renaissance, and modernity, each read through one governing question:
 
 > What kind of being does education presume the learner to be, and given that being, is education the formation of a person or the transmission of knowledge, toward what end, and on whose authority?
 
